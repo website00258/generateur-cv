@@ -1,0 +1,34 @@
+{
+  "name": "cv-generator",
+  "version": "2.0.0",
+  "description": "Générateur de CV professionnel avec 15 templates, export PDF et interface mobile",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 3000",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Deploy to GitHub Pages'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/votre-username/cv-generator.git"
+  },
+  "keywords": [
+    "cv",
+    "resume",
+    "generator",
+    "pdf",
+    "mobile",
+    "responsive",
+    "templates",
+    "professional"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/votre-username/cv-generator/issues"
+  },
+  "homepage": "https://votre-username.github.io/cv-generator",
+  "devDependencies": {},
+  "dependencies": {}
+}

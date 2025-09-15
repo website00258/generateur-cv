@@ -1,0 +1,90 @@
+/* Tech Template Styles */
+.cv-tech {
+    --primary-color: #00d4aa;
+    --secondary-color: #1a202c;
+    --accent-color: #4fd1c7;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #2d3748;
+}
+
+.cv-tech .cv-header {
+    background: var(--secondary-color);
+    color: white;
+    padding: 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.cv-tech .cv-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100px;
+    height: 100px;
+    background: var(--primary-color);
+    opacity: 0.1;
+    border-radius: 50%;
+    transform: translate(30px, -30px);
+}
+
+.cv-tech .cv-header h1 {
+    font-family: 'Courier New', monospace;
+    font-size: 2.5rem;
+    margin: 0;
+    color: var(--primary-color);
+    text-shadow: 0 0 20px rgba(0, 212, 170, 0.3);
+}
+
+.cv-tech .cv-header .title {
+    font-family: 'Courier New', monospace;
+    font-size: 1.2rem;
+    color: #a0aec0;
+    margin: 0.5rem 0;
+}
+
+.cv-tech .cv-section h2 {
+    color: var(--primary-color);
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 1rem;
+    font-size: 1.3rem;
+}
+
+.cv-tech .entry {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-left: 3px solid var(--accent-color);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cv-tech .entry-title {
+    color: var(--secondary-color);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.cv-tech .skill-badge {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    margin: 0.2rem;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.cv-tech .contact-info {
+    font-family: 'Courier New', monospace;
+}
+
+.cv-tech .contact-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+}

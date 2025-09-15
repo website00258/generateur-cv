@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "version": "1.0",
+    "template": "modern",
+    "lastEdited": "2025-09-15T12:00:00Z"
+  },
+  "identity": {
+    "firstName": "Issoufou",
+    "lastName": "ABDOU",
+    "title": "Ingénieur Civil — Calcul & Revit",
+    "summary": "Ingénieur civil (6 ans) spécialisé en béton armé et ferraillage. Expertise Revit, notes de calcul et optimisation des armatures. Réduction moyenne du coût matériaux de 10% sur 3 chantiers.",
+    "photo": "",
+    "location": "Niamey, Niger"
+  },
+  "contact": {
+    "email": "issoufou@example.com",
+    "phone": "+227 96 38 08 77",
+    "website": "https://structurearchitecture.info",
+    "linkedin": "https://www.linkedin.com/in/issoufou",
+    "github": "https://github.com/issou2025"
+  },
+  "experience": [
+    {
+      "title": "Ingénieur Chargé d'Études",
+      "company": "Entreprise XYZ",
+      "start": "2022-03",
+      "end": "2024-06",
+      "location": "Niamey, Niger",
+      "description": "• Conception structurale d'un bâtiment R+2 — dimensionnement des semelles et longrines; optimisation permettant une économie de ferraillage de 12%\n• Automatisation des plans de ferraillage sous Revit : réduit le temps de production des plans de 40% (gain 2 jours / livrable)\n• Supervision chantier — coordination de 20 ouvriers et gestion du planning ; livraison 10 jours avant échéance"
+    },
+    {
+      "title": "Stagiaire Ingénieur",
+      "company": "Bureau d'Études ABC",
+      "start": "2021-06",
+      "end": "2021-08",
+      "location": "Niamey, Niger",
+      "description": "• Participation aux études de dimensionnement de structures en béton armé\n• Réalisation de notes de calcul selon Eurocode 2\n• Apprentissage des logiciels Revit Structure et AutoCAD"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Master en Génie Civil",
+      "institution": "Université de Niamey",
+      "start": "2019",
+      "end": "2021",
+      "description": "Spécialisation en structures et béton armé. Projet de fin d'études sur l'optimisation des armatures."
+    },
+    {
+      "degree": "Licence en Génie Civil",  
+      "institution": "Université de Niamey",
+      "start": "2016",
+      "end": "2019",
+      "description": "Formation générale en génie civil avec mention Bien."
+    }
+  ],
+  "skills": [
+    { "name": "Calcul de structures", "level": 5 },
+    { "name": "Revit Structure", "level": 5 },
+    { "name": "AutoCAD", "level": 4 },
+    { "name": "Notes de calcul (Eurocode/BAEL)", "level": 4 },
+    { "name": "Matlab", "level": 3 },
+    { "name": "Python", "level": 3 },
+    { "name": "Dart / Flutter", "level": 3 },
+    { "name": "Gestion de chantier", "level": 4 }
+  ],
+  "languages": [
+    { "name": "Français", "level": "Natif" },
+    { "name": "Anglais", "level": "B2 — Professionnel" },
+    { "name": "Arabe", "level": "A2" }
+  ],
+  "projects": [
+    {
+      "title": "Application Niger en 8 Régions",
+      "link": "https://github.com/issou2025/niger-regions",
+      "description": "Application Flutter avec UI/UX + cartes offline + export PV PDF. +2k téléchargements.",
+      "images": []
+    },
+    {
+      "title": "Application de métrés",
+      "link": "https://github.com/issou2025/metres-app",
+      "description": "Application Flutter pour calculs de métré et devis automatisés.",
+      "images": []
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Certification Revit Structure",
+      "issuer": "Autodesk",
+      "date": "2024"
+    }
+  ],
+  "additionalInfo": "Permis B • Disponible immédiatement • Bénévolat association technique étudiante",
+  "customSections": []
+}

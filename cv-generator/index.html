@@ -1,0 +1,228 @@
+<!DOCTYPE html>    <div class="container">
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav">
+            <button class="nav-btn active" data-tab="form">📝 Édition</button>
+            <button class="nav-btn" data-tab="preview">👁 Aperçu</button>
+        </div>
+
+        <div class="form-container" id="form-tab">
+            <div class="header-section">
+                <h1>✨ Générateur de CV</h1>
+                <p class="subtitle">Créez votre CV professionnel en quelques minutes</p>
+            </div>
+
+            <div class="toolbar">
+                <button id="export-pdf" class="btn-primary">📄 Exporter PDF</button>
+                <button id="download-json" class="btn-secondary">💾 Sauvegarder</button>
+                <label for="import-json-input" class="btn-secondary">📂 Importer</label>
+                <input type="file" id="import-json-input" accept=".json" style="display: none;">
+                <button id="reset-form" class="btn-danger">🔄 Réinitialiser</button>
+            </div>="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Generator</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/templates/classic.css" id="template-classic" disabled>
+    <link rel="stylesheet" href="css/templates/modern.css" id="template-modern" disabled>
+    <link rel="stylesheet" href="css/templates/creative.css" id="template-creative" disabled>
+    <link rel="stylesheet" href="css/templates/minimal.css" id="template-minimal" disabled>
+    <link rel="stylesheet" href="css/templates/ats.css" id="template-ats" disabled>
+    <link rel="stylesheet" href="css/templates/tech.css" id="template-tech" disabled>
+    <link rel="stylesheet" href="css/templates/executive.css" id="template-executive" disabled>
+    <link rel="stylesheet" href="css/templates/designer.css" id="template-designer" disabled>
+    <link rel="stylesheet" href="css/templates/medical.css" id="template-medical" disabled>
+    <link rel="stylesheet" href="css/templates/legal.css" id="template-legal" disabled>
+    <link rel="stylesheet" href="css/templates/academic.css" id="template-academic" disabled>
+    <link rel="stylesheet" href="css/templates/sales.css" id="template-sales" disabled>
+    <link rel="stylesheet" href="css/templates/startup.css" id="template-startup" disabled>
+    <link rel="stylesheet" href="css/templates/freelance.css" id="template-freelance" disabled>
+    <link rel="stylesheet" href="css/templates/international.css" id="template-international" disabled>
+    <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Générateur de CV</h1>
+            <p>Remplissez les champs à gauche — l’aperçu à droite mettra à jour automatiquement votre CV. Cliquez sur ‘Exporter en PDF’ pour obtenir un fichier A4 prêt à imprimer.</p>
+
+            <div class="toolbar">
+                <button id="export-pdf">Exporter en PDF</button>
+                <button id="download-json">Télécharger JSON</button>
+                <label for="import-json-input" class="button">Importer JSON</label>
+                <input type="file" id="import-json-input" accept=".json" style="display: none;">
+                <button id="reset-form">Réinitialiser</button>
+            </div>
+
+            <form id="cv-form">
+                <!-- Paramètres -->
+                <fieldset>
+                    <legend>Paramètres</legend>
+                    <label for="template-select">Template:</label>
+                    <select id="template-select">
+                        <option value="classic">🏛 Classique</option>
+                        <option value="modern" selected>🌟 Moderne</option>
+                        <option value="creative">🎨 Créatif</option>
+                        <option value="minimal">⚡ Minimaliste</option>
+                        <option value="ats">🤖 ATS-Friendly</option>
+                        <option value="tech">💻 Tech</option>
+                        <option value="executive">👔 Executive</option>
+                        <option value="designer">🎭 Designer</option>
+                        <option value="medical">🏥 Medical</option>
+                        <option value="legal">⚖️ Legal</option>
+                        <option value="academic">🎓 Academic</option>
+                        <option value="sales">📈 Sales</option>
+                        <option value="startup">🚀 Startup</option>
+                        <option value="freelance">💼 Freelance</option>
+                        <option value="international">🌍 International</option>
+                    </select>
+                    <small>Choisissez le style qui correspond à votre domaine professionnel</small>
+                </fieldset>
+
+                <!-- En-tête -->
+                <fieldset>
+                    <legend>En-tête</legend>
+                    <label for="firstName">Prénom:</label>
+                    <input type="text" id="firstName" data-path="identity.firstName" placeholder="Issoufou">
+                    <label for="lastName">Nom:</label>
+                    <input type="text" id="lastName" data-path="identity.lastName" placeholder="ABDOU">
+                    <label for="title">Titre professionnel (poste recherché):</label>
+                    <input type="text" id="title" data-path="identity.title" placeholder="Ingénieur Civil — Calcul & Revit">
+                    <small>Exemple: "Ingénieur Civil — Génie Civil" ou "Développeur Full-Stack"</small>
+                    <label for="location">Lieu:</label>
+                    <input type="text" id="location" data-path="identity.location" placeholder="Niamey, Niger">
+                    <label for="photo">Photo (optionnelle):</label>
+                    <input type="file" id="photo" accept="image/*">
+                    <div id="photo-drop-zone" class="drop-zone">Glissez-déposez une image ou cliquez pour sélectionner</div>
+                    <img id="photo-preview" src="" alt="Aperçu photo" style="max-width: 100px; display: none;">
+                    <small>Une photo professionnelle peut être ajoutée mais n'est pas obligatoire</small>
+                </fieldset>
+
+                <!-- Accroche/Résumé -->
+                <fieldset>
+                    <legend>Accroche (2-4 lignes)</legend>
+                    <label for="summary">Résumé professionnel:</label>
+                    <textarea id="summary" data-path="identity.summary" placeholder="Ingénieur civil spécialisé en structures et béton armé. Expérience en conception et suivi de chantiers avec réduction des coûts de 12% grâce à l'optimisation des armatures."></textarea>
+                    <small>Mentionnez: votre poste, années d'expérience, compétences clés, et un résultat quantifié si possible</small>
+                </fieldset>
+
+                <!-- Contact -->
+                <fieldset>
+                    <legend>Contact</legend>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" data-path="contact.email">
+                    <label for="phone">Téléphone:</label>
+                    <input type="tel" id="phone" data-path="contact.phone">
+                    <label for="website">Site web:</label>
+                    <input type="url" id="website" data-path="contact.website">
+                    <label for="linkedin">LinkedIn:</label>
+                    <input type="url" id="linkedin" data-path="contact.linkedin">
+                    <label for="github">GitHub:</label>
+                    <input type="url" id="github" data-path="contact.github">
+                </fieldset>
+
+                <!-- Expériences professionnelles -->
+                <fieldset id="experience-section">
+                    <legend>Expériences professionnelles (ordre anti-chronologique)</legend>
+                    <small>Pour chaque poste: Titre — Entreprise — Lieu — Dates (mm/yyyy). Utilisez des verbes d'action et quantifiez vos résultats</small>
+                    <div id="experience-list"></div>
+                    <button type="button" id="add-experience">Ajouter une expérience</button>
+                    <div class="example">
+                        <strong>Exemple de description:</strong><br>
+                        • Conception structurale d'un bâtiment R+2 — optimisation permettant une économie de ferraillage de 12%<br>
+                        • Supervision chantier de 20 ouvriers — livraison 10 jours avant échéance
+                    </div>
+                </fieldset>
+
+                <!-- Formation -->
+                <fieldset id="education-section">
+                    <legend>Formation</legend>
+                    <small>Diplôme — École/Université — Années. Mentionnez les distinctions si pertinentes</small>
+                    <div id="education-list"></div>
+                    <button type="button" id="add-education">Ajouter une formation</button>
+                </fieldset>
+
+                <!-- Certifications -->
+                <fieldset id="certifications-section">
+                    <legend>Certifications / Formations complémentaires</legend>
+                    <small>Certifications professionnelles, formations courtes, etc.</small>
+                    <div id="certifications-list"></div>
+                    <button type="button" id="add-certification">Ajouter une certification</button>
+                </fieldset>
+
+                <!-- Compétences clés -->
+                <fieldset id="skills-section">
+                    <legend>Compétences clés (8-12 max)</legend>
+                    <small>Séparez en catégories: Techniques / Outils / Langages / Soft skills</small>
+                    <div id="skills-list"></div>
+                    <button type="button" id="add-skill">Ajouter une compétence</button>
+                    <div class="example">
+                        <strong>Exemple:</strong> Calcul de structures • Revit Structure • AutoCAD • Python • Gestion de chantier
+                    </div>
+                </fieldset>
+
+                <!-- Langues -->
+                <fieldset id="languages-section">
+                    <legend>Langues</legend>
+                    <small>Utilisez le niveau CECRL (A1-C2) ou descriptif (natif, professionnel, intermédiaire)</small>
+                    <div id="languages-list"></div>
+                    <button type="button" id="add-language">Ajouter une langue</button>
+                    <div class="example">
+                        <strong>Exemple:</strong> Français (natif) • Anglais (B2 — professionnel) • Arabe (A2)
+                    </div>
+                </fieldset>
+
+                <!-- Informations complémentaires -->
+                <fieldset>
+                    <legend>Informations complémentaires (optionnel)</legend>
+                    <label for="additionalInfo">Permis, disponibilité, hobbies pertinents:</label>
+                    <textarea id="additionalInfo" data-path="additionalInfo" placeholder="Permis B • Disponible immédiatement • Bénévolat association technique"></textarea>
+                    <small>Mentionnez uniquement les informations pertinentes pour le poste</small>
+                </fieldset>
+
+                <!-- Projets -->
+                <fieldset id="projects-section">
+                    <legend>Projets</legend>
+                    <div id="projects-list"></div>
+                    <button type="button" id="add-project">Ajouter un projet</button>
+                </fieldset>
+
+            </form>
+        </div>
+
+        <div class="preview-container" id="preview-tab">
+            <div class="preview-header">
+                <h2>📋 Aperçu de votre CV</h2>
+                <div class="template-selector-mobile">
+                    <label>🎨 Style:</label>
+                    <select id="template-select-mobile">
+                        <option value="classic">Classique</option>
+                        <option value="modern" selected>Moderne</option>
+                        <option value="creative">Créatif</option>
+                        <option value="minimal">Minimaliste</option>
+                        <option value="ats">ATS-Friendly</option>
+                        <option value="tech">Tech</option>
+                        <option value="executive">Executive</option>
+                        <option value="designer">Designer</option>
+                        <option value="medical">Medical</option>
+                        <option value="legal">Legal</option>
+                        <option value="academic">Academic</option>
+                        <option value="sales">Sales</option>
+                        <option value="startup">Startup</option>
+                        <option value="freelance">Freelance</option>
+                        <option value="international">International</option>
+                    </select>
+                </div>
+            </div>
+            <div id="preview" class="cv-preview">
+                <!-- L'aperçu du CV sera injecté ici -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/templates/renderers.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

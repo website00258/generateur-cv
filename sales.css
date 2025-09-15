@@ -1,0 +1,155 @@
+/* Sales Template Styles */
+.cv-sales {
+    --primary-color: #e74c3c;
+    --secondary-color: #f39c12;
+    --accent-color: #27ae60;
+    --dark-color: #2c3e50;
+    background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.cv-sales .cv-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 3rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.cv-sales .cv-header::before {
+    content: '📈';
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    font-size: 3rem;
+    opacity: 0.3;
+}
+
+.cv-sales .cv-header h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cv-sales .cv-header .title {
+    font-size: 1.4rem;
+    font-weight: 300;
+    margin: 1rem 0;
+    color: rgba(255,255,255,0.9);
+}
+
+.cv-sales .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    margin-bottom: 2rem;
+    padding-left: 2rem;
+}
+
+.cv-sales .cv-section h2::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+}
+
+.cv-sales .entry {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.15);
+    border-left: 5px solid var(--secondary-color);
+    position: relative;
+}
+
+.cv-sales .entry::after {
+    content: '';
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 10px;
+    height: 10px;
+    background: var(--accent-color);
+    border-radius: 50%;
+}
+
+.cv-sales .entry-title {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.cv-sales .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.cv-sales .entry-description {
+    color: var(--dark-color);
+    line-height: 1.6;
+}
+
+.cv-sales .achievement {
+    background: linear-gradient(135deg, #e8f5e8, #d4edda);
+    padding: 1rem;
+    margin: 1rem 0;
+    border-left: 4px solid var(--accent-color);
+    border-radius: 5px;
+}
+
+.cv-sales .achievement::before {
+    content: '🏆 ';
+    font-weight: bold;
+}
+
+.cv-sales .skill-badge {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 0.6rem 1.2rem;
+    margin: 0.3rem;
+    border-radius: 25px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.cv-sales .contact-info {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.cv-sales .contact-info span {
+    display: inline-block;
+    margin: 0.5rem 1rem;
+    font-weight: 600;
+}
+
+.cv-sales .quota-achievement {
+    background: #fff3cd;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 5px;
+    font-weight: 600;
+    color: var(--dark-color);
+}

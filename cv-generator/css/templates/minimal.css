@@ -1,0 +1,72 @@
+/* Minimal Template Styles */
+.cv-minimal {
+    --primary-color: #000000;
+    --font-heading: "Inter", sans-serif;
+    --font-body: "Inter", sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+.cv-minimal .cv-header {
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+.cv-minimal h1 {
+    font-size: 2rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+.cv-minimal .title {
+    font-size: 1.1rem;
+    margin: 0.25rem 0;
+    font-weight: 300;
+}
+
+.cv-minimal .contact-info {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+.cv-minimal .contact-info span {
+    margin-right: 1.5rem;
+}
+
+.cv-minimal .cv-section {
+    margin-bottom: 2.5rem;
+}
+
+.cv-minimal .cv-section h2 {
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-minimal .entry {
+    margin-bottom: 1.5rem;
+}
+
+.cv-minimal .entry-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+}
+
+.cv-minimal .entry-title {
+    font-weight: 500;
+}
+
+.cv-minimal .entry-meta {
+    font-size: 0.9rem;
+    font-weight: 300;
+}
+
+.cv-minimal .entry-description {
+    font-weight: 300;
+    font-size: 0.95rem;
+}

@@ -1,0 +1,121 @@
+/* Medical Template Styles */
+.cv-medical {
+    --primary-color: #2980b9;
+    --secondary-color: #27ae60;
+    --accent-color: #e74c3c;
+    --medical-blue: #3498db;
+    background: #fdfdfd;
+    font-family: 'Times New Roman', serif;
+}
+
+.cv-medical .cv-header {
+    background: white;
+    color: var(--primary-color);
+    padding: 3rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    border-bottom: 4px solid var(--medical-blue);
+    text-align: center;
+}
+
+.cv-medical .cv-header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    font-weight: 400;
+    color: var(--primary-color);
+}
+
+.cv-medical .cv-header .title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin: 1rem 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.cv-medical .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid var(--medical-blue);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.cv-medical .cv-section h2::after {
+    content: '⚕️';
+    position: absolute;
+    right: 0;
+    top: 0;
+    font-size: 1.2rem;
+}
+
+.cv-medical .entry {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #e0e0e0;
+    border-left: 4px solid var(--medical-blue);
+    border-radius: 5px;
+}
+
+.cv-medical .entry-title {
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.cv-medical .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 500;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.cv-medical .entry-description {
+    line-height: 1.6;
+    color: #333;
+}
+
+.cv-medical .skill-badge {
+    background: var(--medical-blue);
+    color: white;
+    padding: 0.4rem 0.8rem;
+    margin: 0.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.cv-medical .contact-info {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    margin-top: 1rem;
+}
+
+.cv-medical .contact-info span {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.cv-medical .medical-license {
+    background: linear-gradient(135deg, #ecf0f1, #bdc3c7);
+    padding: 1rem;
+    border-radius: 5px;
+    margin: 1rem 0;
+    border-left: 4px solid var(--accent-color);
+}
+
+.cv-medical .medical-license strong {
+    color: var(--accent-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}

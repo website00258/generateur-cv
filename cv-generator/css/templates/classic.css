@@ -1,0 +1,62 @@
+/* Classic Template Styles */
+.cv-classic {
+    --primary-color: #0b3d91; /* Deep blue for classic template */
+    display: flex;
+}
+
+.cv-classic .left-column {
+    width: 30%;
+    padding-right: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.cv-classic .right-column {
+    width: 70%;
+    padding-left: 20px;
+}
+
+.cv-classic .cv-header {
+    text-align: left;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.cv-classic h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin: 0;
+}
+
+.cv-classic .title {
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+.cv-classic .cv-section h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.cv-classic .contact-info p {
+    margin: 0.3rem 0;
+}
+
+.cv-classic .entry {
+    margin-bottom: 1.2rem;
+}
+
+.cv-classic .entry-title {
+    font-weight: bold;
+}
+
+.cv-classic .entry-meta {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.3rem;
+}

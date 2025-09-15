@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Générateur de CV Professionnel</title>
+    <meta name="description" content="Créez votre CV professionnel avec 15 templates modernes. Export PDF, interface mobile, templates spécialisés pour tous les secteurs.">
+    <meta name="keywords" content="CV, générateur CV, template CV, PDF, professionnel, mobile">
+    <meta name="author" content="CV Generator">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://votre-username.github.io/cv-generator/">
+    <meta property="og:title" content="Générateur de CV Professionnel">
+    <meta property="og:description" content="Créez votre CV professionnel avec 15 templates modernes. Export PDF, interface mobile.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://votre-username.github.io/cv-generator/">
+    <meta property="twitter:title" content="Générateur de CV Professionnel">
+    <meta property="twitter:description" content="Créez votre CV professionnel avec 15 templates modernes. Export PDF, interface mobile.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>">
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 2rem 0;
+        }
+        
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 1rem;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .feature h3 {
+            margin: 0.5rem 0;
+            color: #ffd93d;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; margin: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📄 Générateur de CV</h1>
+        <p>Créez votre CV professionnel avec 15 templates modernes, export PDF et interface mobile optimisée</p>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🎨 15 Templates</h3>
+                <p>Classique, Tech, Executive, Designer...</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Mobile-Friendly</h3>
+                <p>Interface tactile optimisée</p>
+            </div>
+            <div class="feature">
+                <h3>📄 Export PDF</h3>
+                <p>Qualité professionnelle</p>
+            </div>
+            <div class="feature">
+                <h3>💾 Auto-Save</h3>
+                <p>Sauvegarde automatique</p>
+            </div>
+        </div>
+        
+        <a href="index.html" class="cta-button">🚀 Créer mon CV</a>
+    </div>
+    
+    <script>
+        // Redirect vers index.html après 3 secondes si pas de clic
+        setTimeout(() => {
+            if (!document.querySelector('.cta-button:hover')) {
+                window.location.href = 'index.html';
+            }
+        }, 5000);
+    </script>
+</body>
+</html>

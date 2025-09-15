@@ -1,0 +1,116 @@
+/* ATS-Friendly Template Styles */
+.cv-ats {
+    --primary-color: #000000;
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.4;
+    color: #000;
+    background: #fff;
+}
+
+.cv-ats .cv-header {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.cv-ats .cv-header h1 {
+    font-size: 16pt;
+    font-weight: bold;
+    margin: 0 0 0.25rem 0;
+    text-transform: uppercase;
+}
+
+.cv-ats .cv-header .title {
+    font-size: 12pt;
+    font-weight: bold;
+    margin: 0 0 0.5rem 0;
+}
+
+.cv-ats .cv-header .location {
+    font-size: 10pt;
+    margin: 0 0 0.5rem 0;
+}
+
+.cv-ats .contact-info {
+    font-size: 10pt;
+    margin-bottom: 1rem;
+}
+
+.cv-ats .contact-info span {
+    display: block;
+    margin-bottom: 0.1rem;
+}
+
+.cv-ats .cv-section {
+    margin-bottom: 1.5rem;
+}
+
+.cv-ats .cv-section h2 {
+    font-size: 12pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 0 0.75rem 0;
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.25rem;
+}
+
+.cv-ats .entry {
+    margin-bottom: 1rem;
+}
+
+.cv-ats .entry-header {
+    margin-bottom: 0.25rem;
+}
+
+.cv-ats .entry-title {
+    font-size: 11pt;
+    font-weight: bold;
+    margin: 0;
+}
+
+.cv-ats .entry-meta {
+    font-size: 10pt;
+    margin: 0;
+    font-style: italic;
+}
+
+.cv-ats .entry-description {
+    font-size: 10pt;
+    margin-top: 0.25rem;
+}
+
+.cv-ats .skill-badge {
+    display: inline;
+    margin-right: 0.5rem;
+    font-size: 10pt;
+}
+
+.cv-ats .skill-badge::after {
+    content: " • ";
+}
+
+.cv-ats .skill-badge:last-child::after {
+    content: "";
+}
+
+.cv-ats .language-item {
+    display: inline;
+    margin-right: 1rem;
+    font-size: 10pt;
+}
+
+.cv-ats .photo-container {
+    display: none; /* Hide photos for ATS compatibility */
+}
+
+.cv-ats a {
+    color: #000;
+    text-decoration: none;
+}
+
+/* Ensure clean printing */
+@media print {
+    .cv-ats {
+        font-size: 10pt;
+    }
+}

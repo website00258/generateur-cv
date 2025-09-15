@@ -1,0 +1,72 @@
+/* Creative Template Styles */
+.cv-creative {
+    --primary-color: #6a11cb; /* Purple for creative */
+    --secondary-color: #2575fc; /* Blue for creative */
+    position: relative;
+    padding-left: 80px; /* Space for the side bar */
+}
+
+.cv-creative .sidebar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 60px;
+    background: linear-gradient(to bottom, var(--primary-color), var(--secondary-color));
+}
+
+.cv-creative .cv-header {
+    margin-bottom: 2rem;
+}
+
+.cv-creative .photo-container {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    border: 5px solid white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.cv-creative .photo-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cv-creative h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.8rem;
+    background: -webkit-linear-gradient(var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.cv-creative .cv-section h2 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.2rem;
+    border: none;
+    margin-bottom: 1.5rem;
+}
+
+.cv-creative .entry {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 1.5rem;
+}
+
+.cv-creative .entry::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+}

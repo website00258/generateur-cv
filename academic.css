@@ -1,0 +1,136 @@
+/* Academic Template Styles */
+.cv-academic {
+    --primary-color: #2c3e50;
+    --secondary-color: #8e44ad;
+    --accent-color: #e67e22;
+    --academic-blue: #3498db;
+    background: #ffffff;
+    font-family: 'Times New Roman', serif;
+    line-height: 1.6;
+}
+
+.cv-academic .cv-header {
+    background: white;
+    color: var(--primary-color);
+    padding: 2.5rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.cv-academic .cv-header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+    font-weight: 400;
+    color: var(--primary-color);
+}
+
+.cv-academic .cv-header .title {
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--secondary-color);
+    margin: 0.5rem 0;
+    font-style: italic;
+}
+
+.cv-academic .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--primary-color);
+    padding-bottom: 0.3rem;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+}
+
+.cv-academic .entry {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 1.2rem;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.cv-academic .entry-title {
+    color: var(--primary-color);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+}
+
+.cv-academic .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.cv-academic .entry-description {
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.cv-academic .skill-badge {
+    background: transparent;
+    color: var(--primary-color);
+    padding: 0.2rem 0.5rem;
+    margin: 0.1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 0;
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+.cv-academic .contact-info {
+    border-top: 1px solid #ddd;
+    padding-top: 1rem;
+    margin-top: 1rem;
+}
+
+.cv-academic .contact-info span {
+    display: inline-block;
+    margin-right: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 400;
+}
+
+.cv-academic .publication {
+    margin-bottom: 1rem;
+    padding-left: 1rem;
+    border-left: 2px solid var(--academic-blue);
+}
+
+.cv-academic .publication-title {
+    font-weight: 600;
+    color: var(--primary-color);
+    font-style: italic;
+}
+
+.cv-academic .publication-details {
+    color: var(--secondary-color);
+    font-size: 0.95rem;
+}
+
+.cv-academic .conference {
+    background: #f8f9fa;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-left: 3px solid var(--accent-color);
+}
+
+.cv-academic .grant {
+    background: #fff8e1;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-left: 3px solid var(--accent-color);
+}
+
+.cv-academic .teaching-experience {
+    font-style: italic;
+    color: var(--secondary-color);
+}

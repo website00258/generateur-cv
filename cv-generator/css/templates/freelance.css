@@ -1,0 +1,164 @@
+/* Freelance Template Styles */
+.cv-freelance {
+    --primary-color: #16a085;
+    --secondary-color: #f39c12;
+    --accent-color: #e74c3c;
+    --creative-purple: #9b59b6;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.cv-freelance .cv-header {
+    background: white;
+    color: var(--primary-color);
+    padding: 3rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    position: relative;
+    box-shadow: 0 5px 20px rgba(22, 160, 133, 0.2);
+}
+
+.cv-freelance .cv-header::before {
+    content: '💼';
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    font-size: 2.5rem;
+    opacity: 0.3;
+}
+
+.cv-freelance .cv-header h1 {
+    font-size: 2.6rem;
+    margin: 0;
+    font-weight: 600;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.cv-freelance .cv-header .title {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+    margin: 1rem 0;
+    text-transform: capitalize;
+}
+
+.cv-freelance .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    position: relative;
+    padding-left: 2.5rem;
+}
+
+.cv-freelance .cv-section h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border-radius: 50%;
+}
+
+.cv-freelance .entry {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(22, 160, 133, 0.15);
+    border-top: 4px solid var(--secondary-color);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.cv-freelance .entry:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(22, 160, 133, 0.2);
+}
+
+.cv-freelance .entry-title {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.cv-freelance .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 500;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cv-freelance .project-rate {
+    background: var(--accent-color);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.cv-freelance .skill-badge {
+    background: linear-gradient(45deg, var(--primary-color), var(--creative-purple));
+    color: white;
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    border-radius: 20px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 12px rgba(22, 160, 133, 0.3);
+}
+
+.cv-freelance .contact-info {
+    background: linear-gradient(135deg, var(--primary-color), var(--creative-purple));
+    color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.cv-freelance .contact-info span {
+    font-weight: 500;
+    padding: 0.5rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+}
+
+.cv-freelance .portfolio-link {
+    background: var(--secondary-color);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    margin: 1rem 0;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.cv-freelance .portfolio-link:hover {
+    background: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.cv-freelance .client-testimonial {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 8px;
+    font-style: italic;
+    color: #666;
+}

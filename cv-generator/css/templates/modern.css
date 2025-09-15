@@ -1,0 +1,94 @@
+/* Modern Template Styles */
+.cv-modern {
+    --primary-color: #ff6f61; /* Accent color for modern template */
+}
+
+.cv-modern .cv-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 1.5rem;
+}
+
+.cv-modern .cv-header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.cv-modern .cv-header .title {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.cv-modern .cv-header .summary {
+    font-size: 1rem;
+    color: #555;
+    max-width: 80%;
+    margin: 1rem auto;
+}
+
+.cv-modern .contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+.cv-modern .contact-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+.cv-modern .contact-info a:hover {
+    text-decoration: underline;
+}
+
+.cv-modern .cv-section h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.cv-modern .entry {
+    margin-bottom: 1.5rem;
+}
+
+.cv-modern .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.5rem;
+}
+
+.cv-modern .entry-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.cv-modern .entry-meta {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
+
+.cv-modern .entry-description {
+    padding-left: 1rem;
+    border-left: 2px solid #eee;
+}
+
+.cv-modern .skill-badge {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    margin: 0.2rem;
+    font-size: 0.9rem;
+}

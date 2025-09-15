@@ -1,0 +1,135 @@
+/* Designer Template Styles */
+.cv-designer {
+    --primary-color: #e91e63;
+    --secondary-color: #9c27b0;
+    --accent-color: #ff9800;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    font-family: 'Arial', sans-serif;
+}
+
+.cv-designer .cv-header {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 4rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.cv-designer .cv-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    transform: scale(8);
+}
+
+.cv-designer .cv-header h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    font-weight: 700;
+    position: relative;
+    z-index: 2;
+}
+
+.cv-designer .cv-header .title {
+    font-size: 1.3rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.9);
+    font-style: italic;
+    position: relative;
+    z-index: 2;
+}
+
+.cv-designer .cv-section {
+    position: relative;
+}
+
+.cv-designer .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    font-weight: 700;
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 2rem;
+}
+
+.cv-designer .cv-section h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 15px;
+    height: 15px;
+    background: linear-gradient(45deg, var(--primary-color), var(--accent-color));
+    border-radius: 50%;
+}
+
+.cv-designer .entry {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(233, 30, 99, 0.1);
+    border: 1px solid rgba(233, 30, 99, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.cv-designer .entry::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+}
+
+.cv-designer .entry-title {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.cv-designer .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 500;
+    font-style: italic;
+}
+
+.cv-designer .skill-badge {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    padding: 0.5rem 1.2rem;
+    margin: 0.3rem;
+    border-radius: 25px;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(233, 30, 99, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.cv-designer .skill-badge:hover {
+    transform: translateY(-2px);
+}
+
+.cv-designer .contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+    background: rgba(233, 30, 99, 0.05);
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.cv-designer .contact-info span {
+    color: var(--primary-color);
+    font-weight: 500;
+}

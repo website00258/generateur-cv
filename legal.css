@@ -1,0 +1,154 @@
+/* Legal Template Styles */
+.cv-legal {
+    --primary-color: #1a1a1a;
+    --secondary-color: #8b4513;
+    --accent-color: #d4af37;
+    --text-color: #333;
+    background: #fafafa;
+    font-family: 'Georgia', serif;
+}
+
+.cv-legal .cv-header {
+    background: white;
+    color: var(--primary-color);
+    padding: 3rem 2rem;
+    margin: -2rem -2rem 2rem -2rem;
+    border-bottom: 3px solid var(--secondary-color);
+    text-align: center;
+    position: relative;
+}
+
+.cv-legal .cv-header::after {
+    content: '⚖️';
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    font-size: 2rem;
+    opacity: 0.3;
+}
+
+.cv-legal .cv-header h1 {
+    font-size: 2.8rem;
+    margin: 0;
+    font-weight: 400;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.cv-legal .cv-header .title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+.cv-legal .cv-section h2 {
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.cv-legal .cv-section h2::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 50px;
+    height: 2px;
+    background: var(--accent-color);
+}
+
+.cv-legal .entry {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.cv-legal .entry::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--accent-color);
+}
+
+.cv-legal .entry-title {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+}
+
+.cv-legal .entry-meta {
+    color: var(--secondary-color);
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.cv-legal .entry-description {
+    line-height: 1.7;
+    color: var(--text-color);
+    text-align: justify;
+}
+
+.cv-legal .skill-badge {
+    background: var(--primary-color);
+    color: white;
+    padding: 0.5rem 1rem;
+    margin: 0.3rem;
+    border-radius: 0;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.cv-legal .contact-info {
+    background: white;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    margin-top: 1rem;
+    position: relative;
+}
+
+.cv-legal .contact-info::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+}
+
+.cv-legal .contact-info span {
+    display: block;
+    margin-bottom: 0.8rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.cv-legal .bar-admission {
+    background: #f8f8f8;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-left: 4px solid var(--accent-color);
+    font-weight: 600;
+    color: var(--secondary-color);
+}
